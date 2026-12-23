@@ -1,0 +1,8 @@
+PASS Disconnected file at 390px: wrong example, corrected teaching, unseen example, stamp; keyboard dialog/Escape and no remote requests.
+PASS Declining provider consent cleans the callback URL, sends no lesson and leaves offline play intact.
+PASS Simulated granular consent and successful exchange; no automatic model calls, no browser-stored lesson or bearer.
+PASS Paid-only metadata: no generation or consumed attempt, no paid fallback.
+PASS Explicit actions only; simulated insufficient balance and rate limit both stop without retry.
+PASS Mock successful pupil returns a scene; three sent attempts block a fourth.
+PASS Disconnect returns to local play; reload clears stamps. No unexpected HTTP destinations or page errors.
+Chromium 153.0.8010.12. 7 independent fixture journeys. Real provider requests: 0. Purchases and public actions: 0. Real authentication, entitlement and billing untested.

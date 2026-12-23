@@ -1,0 +1,16 @@
+✔ three distinct idioms each lead to the right and the wrong scene depending on the teaching example (3.885847ms)
+✔ AI sees only selected clues and serialized scenes, never internal answer key; no tools or streaming (1.998412ms)
+✔ only A/B/C decode; arbitrary prose and empty or missing replies are not shown (1.190473ms)
+✔ HTTPS/loopback guard, fresh one-use state and S256 challenge with narrow permission request (62.656475ms)
+✔ clean callback before exchange; grant has exact callback + verifier, no persisted token, no replay (3.765145ms)
+✔ cancelled, stale, invalid-state, duplicate-code, changed redirect and fragment callbacks make zero network calls (8.55121ms)
+✔ no implicit generation or refresh; suppressed if model unconfirmed, unknown, paid only, unsupported or cancelled (1.773763ms)
+✔ only correct-host completion sees bearer; one POST; failed answers consume one attempt, no automatic retry (1.216421ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 535.8731
